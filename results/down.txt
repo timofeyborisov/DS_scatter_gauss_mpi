@@ -1,0 +1,48 @@
+edge 0 4 bytes=48 start=0 finish=148
+edge 0 1 bytes=12 start=148 finish=260
+rank=0 delivery=0 done=260
+edge 1 2 bytes=8 start=260 finish=368
+rank=1 delivery=260 done=368
+edge 2 3 bytes=4 start=368 finish=472
+rank=2 delivery=368 done=472
+rank=3 delivery=472 done=472
+edge 4 8 bytes=32 start=148 finish=280
+edge 4 5 bytes=12 start=280 finish=392
+rank=4 delivery=148 done=392
+edge 5 6 bytes=8 start=392 finish=500
+rank=5 delivery=392 done=500
+edge 6 7 bytes=4 start=500 finish=604
+rank=6 delivery=500 done=604
+rank=7 delivery=604 done=604
+edge 8 12 bytes=16 start=280 finish=396
+edge 8 9 bytes=12 start=396 finish=508
+rank=8 delivery=280 done=508
+edge 9 10 bytes=8 start=508 finish=616
+rank=9 delivery=508 done=616
+edge 10 11 bytes=4 start=616 finish=720
+rank=10 delivery=616 done=720
+rank=11 delivery=720 done=720
+edge 12 13 bytes=12 start=396 finish=508
+rank=12 delivery=396 done=508
+edge 13 14 bytes=8 start=508 finish=616
+rank=13 delivery=508 done=616
+edge 14 15 bytes=4 start=616 finish=720
+rank=14 delivery=616 done=720
+rank=15 delivery=720 done=720
+block 0 expected=-75 got=-75
+block 1 expected=-58 got=-58
+block 2 expected=-41 got=-41
+block 3 expected=-24 got=-24
+block 4 expected=-7 got=-7
+block 5 expected=10 got=10
+block 6 expected=27 got=27
+block 7 expected=44 got=44
+block 8 expected=61 got=61
+block 9 expected=78 got=78
+block 10 expected=95 got=95
+block 11 expected=112 got=112
+block 12 expected=129 got=129
+block 13 expected=146 got=146
+block 14 expected=163 got=163
+block 15 expected=180 got=180
+order=down time=720 check=OK
