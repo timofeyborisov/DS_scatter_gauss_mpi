@@ -40,7 +40,6 @@ static int owner(const Matrix *m, int i) {
     return i < e * (q + 1) ? i / (q + 1) : e + (i - e * (q + 1)) / q;
 }
 
-/* Index-based generator: a replacement can regenerate any original row. */
 static double entry(int n, int i, int j) {
     if (i == j) return 1.0 + 2.0 * n;
 
@@ -244,8 +243,6 @@ int main(int argc, char **argv) {
     for (int epoch = 0; epoch <= failures; ++epoch) {
         int stop = epoch == failures ? m.n : number(argv[5 + epoch]);
 
-        /* All ranks know the fault schedule. Idle ranks wait in the next split
-           or the final reduction. They never enter a worker collective. */
         MPI_Comm_split(MPI_COMM_WORLD, slot < 0 ? MPI_UNDEFINED : 0, slot, &m.comm);
 
         if (slot >= 0) {
